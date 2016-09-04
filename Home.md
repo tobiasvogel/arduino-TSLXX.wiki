@@ -9,14 +9,14 @@ Development has just begun. Transformation into Arduino Library in progress.
 
 ## Roadmap
 
-Have a look at the [List of open Tasks]. 
+Have a look at the [List of open Tasks](../ListOfOpenTasks). 
 
 ## Reference
 
-* [Datasheets] 
-* [Wiring diagrams] 
-* [API] 
-* [Fritzing! Parts]
+* [Datasheets](../Datasheets)
+* [Wiring Diagrams](../WiringDiagrams) 
+* [API](../API) 
+* [Fritzing! Parts](../FritzingParts)
 
 ## Disclaimer
 
