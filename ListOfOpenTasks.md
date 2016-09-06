@@ -6,9 +6,11 @@
 - [ ] Create Fritzing! Parts Library
 - [ ] Write API-Documentation
 - [ ] Draw Wiring Diagrams
+- [ ] Finish Visualizer App
 
 
 
 ### Future Plans
 
 - [ ] Provide Eagle Parts Library
+- [ ] Provide static builds of the Visualizer App
