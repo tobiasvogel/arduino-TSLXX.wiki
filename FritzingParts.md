@@ -1,2 +1,2 @@
-# Fritzing! Parts
+# Fritzing Parts
 ---
