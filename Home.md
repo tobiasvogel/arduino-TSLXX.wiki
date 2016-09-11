@@ -16,7 +16,7 @@ Have a look at the [List of open Tasks](../wiki/ListOfOpenTasks).
 * [Datasheets](../wiki/Datasheets)
 * [Wiring Diagrams](../wiki/WiringDiagrams) 
 * [API](../wiki/API) 
-* [Fritzing! Parts](../wiki/FritzingParts)
+* [Fritzing Parts](../wiki/FritzingParts)
 * [Visualizer](../wiki/VisualizerApp) C++ App ([Qt](http://www.qt.io) / cross-platform)
  
 ## Disclaimer
