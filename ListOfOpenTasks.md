@@ -3,7 +3,7 @@
 
 - [x] ~~Upload and Link Datasheets to this wiki~~
 - [ ] Finish Arduino Library
-- [ ] Create Fritzing! Parts Library
+- [ ] Create Fritzing Parts Library
 - [ ] Write API-Documentation
 - [ ] Draw Wiring Diagrams
 - [ ] Finish Visualizer App
